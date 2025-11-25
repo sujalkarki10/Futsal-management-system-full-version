@@ -1,0 +1,7 @@
+backend/virtualenv/
+.idea/
+backend/myenv/
+backend/db.sqlite3/
+backend/__pycache__/
+frontendsrc
+
